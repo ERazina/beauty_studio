@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ru" class="scroll-smooth scroll-mt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Beauty Studio — Салон красоты | Онлайн-запись</title>
+
+    <meta
+      name="description"
+      content="Салон красоты: маникюр, педикюр, брови и ресницы. Онлайн-запись без звонков и ожидания."
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://your-domain.com/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <!-- Preload -->
+    <link rel="preload" as="image" href="main6.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Beauty Studio — Салон красоты" />
+
+    <meta
+      property="og:description"
+      content="Маникюр, педикюр, брови и ресницы — онлайн-запись за 1 минуту"
+    />
+
+    <meta property="og:image" content="main6.png" />
+
+    <meta property="og:type" content="website" />
+
+    <meta property="og:url" content="https://your-domain.com/" />
+
+    <meta property="og:site_name" content="Beauty Studio" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content="Beauty Studio — Салон красоты" />
+
+    <meta
+      name="twitter:description"
+      content="Маникюр, педикюр, брови и ресницы"
+    />
+
+    <meta name="twitter:image" content="main6.png" />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Beauty Studio",
+        "image": "https://your-domain.com/main6.png",
+        "url": "https://your-domain.com",
+        "telephone": "+7-999-999-99-99",
+        "priceRange": "₽₽",
+        "sameAs": ["https://t.me/elina_razina"]
+      }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-[#F6F6F6] text-[#111827]">
+    <!-- HEADER -->
+    <header
+      class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-gray-100"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between"
+      >
+        <div class="font-semibold text-lg">Beauty Studio</div>
+
+        <nav class="hidden md:flex gap-6 text-sm text-[#111827]">
+          <a href="#services" class="hover:text-[#C9A227] transition">
+            Услуги
+          </a>
+
+          <a href="#gallery" class="hover:text-[#C9A227] transition">
+            Работы
+          </a>
+
+          <a href="#reviews" class="hover:text-[#C9A227] transition">
+            Отзывы
+          </a>
+
+          <a href="#price" class="hover:text-[#C9A227] transition">
+            Прайс-лист
+          </a>
+        </nav>
+
+        <a
+          href="https://t.me/elina_razina"
+          class="bg-[#C9A227] text-white px-4 py-2 rounded-xl text-sm font-medium hover:brightness-90 transition"
+        >
+          Записаться
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <div class="max-w-6xl mx-auto px-4 md:px-8">
+        <!-- HERO -->
+        <section
+          class="relative py-28 md:rounded-3xl overflow-hidden text-center bg-cover bg-[center_30%] mt-8"
+          style="background-image: url(&quot;./img/main6.png&quot;)"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/60"
+          ></div>
+
+          <div class="relative z-10 text-white px-4">
+            <h1
+              class="text-3xl md:text-6xl font-bold max-w-4xl mx-auto leading-tight"
+            >
+              Маникюр и beauty-процедуры, после которых хочется смотреть на себя
+              чаще
+            </h1>
+
+            <p class="mt-5 text-white/80 text-lg max-w-2xl mx-auto">
+              Маникюр, педикюр, брови и ресницы — без звонков и ожидания
+            </p>
+
+            <div class="mt-8 flex flex-col md:flex-row gap-4 justify-center">
+              <a
+                href="https://t.me/elina_razina"
+                class="bg-[#C9A227] text-white px-7 py-4 rounded-xl font-medium hover:brightness-90 transition"
+              >
+                Записаться онлайн
+              </a>
+
+              <a
+                href="#services"
+                class="border border-white/30 text-white px-7 py-4 rounded-xl hover:bg-white/10 transition"
+              >
+                Посмотреть услуги
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="py-20 md:py-28">
+          <h2 class="sr-only">Преимущества</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300 p-6"
+            >
+              <h3 class="font-semibold text-lg">Опытные мастера</h3>
+
+              <p class="text-sm text-gray-500 mt-2">
+                Специалисты со стажем от 5 лет
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300 p-6"
+            >
+              <h3 class="font-semibold text-lg">Стерильность</h3>
+
+              <p class="text-sm text-gray-500 mt-2">
+                Полная безопасность всех процедур
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300 p-6"
+            >
+              <h3 class="font-semibold text-lg">Онлайн-запись</h3>
+
+              <p class="text-sm text-gray-500 mt-2">
+                Быстрая запись без звонков
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="py-20 md:py-28" id="services">
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+            Наши услуги
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:shadow-md hover:-translate-y-1 transition duration-300"
+            >
+              <img
+                src="./img/maniqure_small.jpg"
+                width="600"
+                height="400"
+                loading="lazy"
+                class="w-full h-56 object-cover rounded-xl mb-4"
+                alt="Маникюр"
+              />
+
+              <h3 class="font-semibold text-lg">Маникюр</h3>
+
+              <p class="text-sm text-gray-500 mt-2">
+                Классический, аппаратный, дизайн
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:shadow-md hover:-translate-y-1 transition duration-300"
+            >
+              <img
+                src="./img/pedicure_small.jpg"
+                width="600"
+                height="400"
+                loading="lazy"
+                class="w-full h-56 object-cover rounded-xl mb-4"
+                alt="Педикюр"
+              />
+
+              <h3 class="font-semibold text-lg">Педикюр</h3>
+
+              <p class="text-sm text-gray-500 mt-2">Уход и эстетика ногтей</p>
+            </article>
+
+            <article
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:shadow-md hover:-translate-y-1 transition duration-300"
+            >
+              <img
+                src="./img/eyebrow.jpg"
+                width="600"
+                height="400"
+                loading="lazy"
+                class="w-full h-56 object-cover rounded-xl mb-4"
+                alt="Брови и ресницы"
+              />
+
+              <h3 class="font-semibold text-lg">Брови и ресницы</h3>
+
+              <p class="text-sm text-gray-500 mt-2">
+                Ламинирование и коррекция
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="py-20 md:py-28" id="gallery">
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+            Наши работы
+          </h2>
+
+          <div
+            class="grid grid-cols-2 md:grid-cols-4 gap-5 auto-rows-[200px] md:auto-rows-[260px]"
+          >
+            <img
+              src="./img/hair-cut.jpg"
+              width="1200"
+              height="800"
+              loading="lazy"
+              class="col-span-2 row-span-2 w-full h-full object-cover rounded-2xl hover:scale-[1.02] transition duration-300"
+              alt="Работа салона"
+            />
+
+            <img
+              src="./img/hair_cut.jpg"
+              width="600"
+              height="400"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-2xl hover:scale-[1.02] transition duration-300"
+              alt="Стрижка"
+            />
+
+            <img
+              src="./img/hair-cut2.jpg"
+              width="600"
+              height="400"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-2xl hover:scale-[1.02] transition duration-300"
+              alt="Стрижка"
+            />
+
+            <img
+              src="./img/manicure_work.jpg"
+              width="600"
+              height="400"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-2xl hover:scale-[1.02] transition duration-300"
+              alt="Маникюр"
+            />
+
+            <img
+              src="./img/pediccure_work.jpg"
+              width="600"
+              height="400"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-2xl hover:scale-[1.02] transition duration-300"
+              alt="Педикюр"
+            />
+          </div>
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="py-20 md:py-28" id="reviews">
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+            Отзывы клиентов
+          </h2>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6"
+            >
+              <p class="text-gray-700 leading-relaxed">
+                «Очень приятная атмосфера, мастера супер. Всё аккуратно и
+                красиво!»
+              </p>
+
+              <div class="mt-5 font-semibold">Анна</div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6"
+            >
+              <p class="text-gray-700 leading-relaxed">
+                «Записалась онлайн — быстро и удобно. Обязательно вернусь
+                снова.»
+              </p>
+
+              <div class="mt-5 font-semibold">Мария</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PRICE -->
+        <section class="py-20 md:py-28" id="price">
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+            Прайс-лист
+          </h2>
+
+          <div class="max-w-3xl mx-auto space-y-4">
+            <div
+              class="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 flex justify-between items-center"
+            >
+              <div>
+                <h3 class="font-semibold">Маникюр</h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  Классический / аппаратный
+                </p>
+              </div>
+
+              <div class="text-lg font-semibold text-[#C9A227]">от 1 500 ₽</div>
+            </div>
+
+            <div
+              class="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 flex justify-between items-center"
+            >
+              <div>
+                <h3 class="font-semibold">Маникюр + покрытие</h3>
+                <p class="text-sm text-gray-500 mt-1">Гель-лак / дизайн</p>
+              </div>
+
+              <div class="text-lg font-semibold text-[#C9A227]">от 2 500 ₽</div>
+            </div>
+
+            <div
+              class="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 flex justify-between items-center"
+            >
+              <div>
+                <h3 class="font-semibold">Педикюр</h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  Классический / аппаратный
+                </p>
+              </div>
+
+              <div class="text-lg font-semibold text-[#C9A227]">от 2 000 ₽</div>
+            </div>
+
+            <div
+              class="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 flex justify-between items-center"
+            >
+              <div>
+                <h3 class="font-semibold">Брови</h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  Коррекция / окрашивание
+                </p>
+              </div>
+
+              <div class="text-lg font-semibold text-[#C9A227]">от 1 200 ₽</div>
+            </div>
+          </div>
+
+          <div class="text-center mt-10">
+            <a
+              href="https://t.me/elina_razina"
+              class="inline-block bg-[#C9A227] text-white px-8 py-4 rounded-xl font-medium hover:brightness-90 transition"
+            >
+              Записаться
+            </a>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section
+          class="relative py-28 md:rounded-3xl overflow-hidden text-center bg-cover bg-[center_30%] mb-20"
+          style="background-image: url(&quot;./img/hair-cut.jpg&quot;)"
+        >
+          <div class="absolute inset-0 bg-black/50"></div>
+
+          <div class="relative z-10 text-white px-4">
+            <h2 class="text-3xl md:text-5xl font-bold">
+              Готовы преобразиться?
+            </h2>
+
+            <p class="text-white/80 mt-4 text-lg">Запишитесь прямо сейчас</p>
+
+            <a
+              href="https://t.me/elina_razina"
+              class="mt-8 inline-block bg-[#C9A227] text-white px-8 py-4 rounded-xl font-medium hover:brightness-90 transition"
+            >
+              Записаться
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-14 border-t border-gray-200 bg-white">
+      <div class="max-w-6xl mx-auto px-4 md:px-8">
+        <div class="grid md:grid-cols-3 gap-10">
+          <div>
+            <h2 class="font-semibold text-lg">Beauty Studio</h2>
+
+            <p class="text-sm text-gray-500 mt-3 leading-relaxed">
+              Салон красоты с онлайн-записью. Маникюр, педикюр, брови и ресницы.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="font-semibold">Навигация</h2>
+
+            <div class="flex flex-col gap-2 mt-3 text-sm text-gray-500">
+              <a href="#services">Услуги</a>
+              <a href="#gallery">Работы</a>
+              <a href="#reviews">Отзывы</a>
+              <a href="#price">Прайс-лист</a>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="font-semibold">Контакты</h2>
+
+            <div class="flex flex-col gap-2 mt-3 text-sm text-gray-500">
+              <a href="tel:+79999999999"> +7 (999) 999-99-99 </a>
+
+              <a href="https://t.me/elina_razina"> Telegram </a>
+
+              <span>Москва</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-sm text-gray-400 mt-10 text-center">
+          © 2026 Beauty Studio. Все права защищены.
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING BUTTON -->
+    <a
+      href="https://t.me/elina_razina"
+      class="fixed bottom-5 right-5 z-50 bg-[#C9A227] text-white px-5 py-3 rounded-full shadow-lg hover:scale-105 transition"
+    >
+      Записаться
+    </a>
+  </body>
+</html>
